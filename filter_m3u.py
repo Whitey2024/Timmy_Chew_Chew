@@ -11,7 +11,7 @@ from datetime import datetime
 
 # ========== CONFIG ==========
 SOURCE_URL = "https://raw.githubusercontent.com/BuddyChewChew/My-Streams/main/tv.m3u"
-OUTPUT_FILE = Path.home() / "filtered_tv.m3u"   # change if you want a different location
+OUTPUT_FILE = Path(r"C:\Users\timsc\Downloads\MEmu Download\IPTV\filtered_tv.m3u")   # change if you want a different location
 # ============================
 
 # Keywords / patterns (case-insensitive)
@@ -22,6 +22,12 @@ SPORTS_KEYWORDS = [
     r"golf\s*channel", r"tennis\s*channel", r"fanduel", r"floracing", r"willow",
     r"nbc\s*sports", r"cbs\s*sports", r"tnt\s*sports", r"\bppv\b", r"pay.?per.?view",
     r"ufc\b", r"boxing", r"wwe\b", r"racing", r"\bgolazo\b",
+]
+
+AFRICAN_AMERICAN_KEYWORDS = [
+    r"\bbet\b", r"bet\s*her", r"bet\s*gospel", r"bet\s*jams", r"bet\s*soul",
+    r"tv\s*one", r"bounce\s*tv", r"\baspire\b", r"revolt", r"centric",
+    r"black\s*entertainment", r"african\s*american",
 ]
 
 KIDS_KEYWORDS = [
@@ -37,10 +43,11 @@ SPANISH_KEYWORDS = [
 ]
 
 # Compile once
-SPORTS_RE = re.compile("|".join(SPORTS_KEYWORDS), re.I)
-KIDS_RE   = re.compile("|".join(KIDS_KEYWORDS), re.I)
-SPANISH_RE = re.compile("|".join(SPANISH_KEYWORDS), re.I)
-LOCAL_RE  = re.compile(r"_locals", re.I)
+SPORTS_RE   = re.compile("|".join(SPORTS_KEYWORDS), re.I)
+KIDS_RE     = re.compile("|".join(KIDS_KEYWORDS), re.I)
+SPANISH_RE  = re.compile("|".join(SPANISH_KEYWORDS), re.I)
+AA_RE       = re.compile("|".join(AFRICAN_AMERICAN_KEYWORDS), re.I)   # ← add this
+LOCAL_RE    = re.compile(r"_locals", re.I)
 
 def should_exclude(extinf_line: str, group: str) -> bool:
     """Return True if this channel should be removed."""
@@ -61,11 +68,13 @@ def should_exclude(extinf_line: str, group: str) -> bool:
         extinf_line,
     ]))
 
-    if SPORTS_RE.search(text):
+        if SPORTS_RE.search(text):
         return True
     if KIDS_RE.search(text):
         return True
     if SPANISH_RE.search(text):
+        return True
+    if AA_RE.search(text):
         return True
 
     return False
