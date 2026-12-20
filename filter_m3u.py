@@ -10,7 +10,7 @@ from pathlib import Path
 from datetime import datetime
 
 # ========== CONFIG ==========
-SOURCE_URL = "https://raw.githubusercontent.com/BuddyChewChew/My-Streams/main/tv.m3u"
+SOURCE_URL = "https://https://raw.githubusercontent.com/BuddyChewChew/My-Streams/refs/heads/main/tv.m3u"
 OUTPUT_FILE = Path(r"C:\Users\timsc\Downloads\MEmu Download\IPTV\filtered_tv.m3u")   # change if you want a different location
 # ============================
 
