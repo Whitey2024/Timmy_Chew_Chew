@@ -13,7 +13,7 @@ https://amg00684-accuweather-accuweather-rokuus-0endj.amagi.tv/playlist.m3u8
 https://2-fss-1.streamhoster.com/pl_154/amlst:205432-2055980/playlist.m3u8
 
 #EXTINF:-1 tvg-chno="9" tvg-id="AMC.HD.us2" tvg-name="AMC" tvg-logo="https://dtil.tmsimg.com/assets/s59337_ll_h15_ab.png?w=512&h=270" group-title="TV",AMC
-https://tvsen6.aynaott.com/sdgavberybaebyA/index.m3u8
+https://tvsen6.aynaott.com/sdgavberybaSHng/index.m3u8
 
 #EXTINF:-1 tvg-chno="10" tvg-id="American.Heroes.Channel.HD.us2" tvg-name="American Heroes Channel" tvg-logo="https://dtil.tmsimg.com/assets/s78808_ll_h15_aa.png?w=512&h=270" group-title="TV",American Heroes Channel
 http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8
@@ -346,7 +346,7 @@ https://tvsen6.aynaott.com/travelxpe5hsrt6/index.m3u8
 https://db691j6te7mt4.cloudfront.net/out/v1/f65bdb9d5ac1498ba700027b5ca8a383/index.m3u8
 
 #EXTINF:-1 tvg-chno="152" tvg-id="TLC.HD.(US).us2" tvg-name="TLC" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/tlc-us.png" group-title="TV",TLC
-https://tvsen6.aynaott.com/tlc_hdASETfbseht/index.m3u8
+https://tvsen6.aynaott.com/tlc_hdASETfbse/index.m3u8
 
 #EXTINF:-1 tvg-chno="153" tvg-id="TNT.HD.us2" tvg-name="TNT" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/tnt-us.png" group-title="TV",TNT
 https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8
